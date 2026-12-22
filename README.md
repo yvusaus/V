@@ -58,6 +58,12 @@ vps log
 vps check
 ```
 
+更新 sing-box 到最新正式版（配置和链接不变，自动重启节点）：
+
+```bash
+vps update
+```
+
 只卸载节点（调优和基础组件都保留）：
 
 ```bash
