@@ -7,7 +7,7 @@
 在服务器 SSH 里粘贴这一条（代码框右上角有复制按钮）：
 
 ```bash
-bash <(wget -qO- https://raw.githubusercontent.com/yvusaus/vps/main/install-vps.sh)
+bash <(wget -qO- https://raw.githubusercontent.com/yvusaus/V/main/install-vps.sh)
 ```
 
 自动装好：基础组件 → BBR + TCP 调优 → VLESS 节点（随机端口 20000–60000）→ `vps` 管理命令，最后自测并打印节点链接。不含 socat 保活（普通 VPS 没有 Azure 空闲超时，不需要）。
