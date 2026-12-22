@@ -57,3 +57,9 @@ vps log
 ```bash
 vps check
 ```
+
+只卸载节点（调优和基础组件都保留）：
+
+```bash
+vps uninstall
+```

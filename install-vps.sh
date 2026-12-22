@@ -160,11 +160,17 @@ PYEOF
     echo "提醒：云厂商后台防火墙/安全组放行新端口 $NEW_PORT，旧链接作废。新链接："
     "$0" link
     ;;
+  uninstall)
+    systemctl disable --now sing-box 2>/dev/null || true
+    rm -rf /etc/sing-box
+    systemctl daemon-reload
+    echo "节点已卸载（调优/基础组件保留）"
+    ;;
   *)
-    echo "用法: vps [status|restart|start|stop|log|check|config|link|passwd|port（随机换端口+换密码）]"
+    echo "用法: vps [status|restart|start|stop|log|check|config|link|passwd|port（随机换端口+换密码）|uninstall]"
     ;;
 esac
 VPS_EOF
 chmod +x /usr/local/bin/vps
-echo "管理命令: vps [status|restart|log|check|link|passwd|port]"
+echo "管理命令: vps [status|restart|log|check|link|passwd|port|uninstall]"
 echo ALL_DONE
