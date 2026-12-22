@@ -1,6 +1,6 @@
 # VPS 专用（一键安装）
 
-普通 VPS（非 Azure），Debian 12/13，root 运行。一条命令装完整套定版。
+普通 VPS Debian 12/13，root 运行。一条命令装完整套定版。
 
 ## 一键安装
 
