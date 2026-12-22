@@ -175,7 +175,8 @@ PYEOF
     ;;
   uninstall)
     systemctl disable --now sing-box 2>/dev/null || true
-    rm -rf /etc/sing-box
+    rm -rf /etc/sing-box /tmp/sing-box-backup
+    rm -f "$(command -v sing-box 2>/dev/null)" /usr/local/bin/vps
     systemctl daemon-reload
     echo "节点已卸载（调优/基础组件保留）"
     ;;
