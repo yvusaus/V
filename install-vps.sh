@@ -5,7 +5,7 @@ set -e
 export DEBIAN_FRONTEND=noninteractive
 [ "$(id -u)" = "0" ] || { echo "请用 root 运行"; exit 1; }
 echo "=== 1. 基础组件 ==="
-apt update >/tmp/apt.log 2>&1 && apt install -y curl wget ca-certificates openssl >>/tmp/apt.log 2>&1 && echo APT_OK
+apt update >/tmp/apt.log 2>&1 && apt install -y curl wget ca-certificates openssl python3 python3-cryptography iproute2 >>/tmp/apt.log 2>&1 && echo APT_OK
 echo "=== 2. BBR + TCP调优 ==="
 echo "net.core.default_qdisc=fq" > /etc/sysctl.d/99-bbr.conf
 echo "net.ipv4.tcp_congestion_control=bbr" >> /etc/sysctl.d/99-bbr.conf
