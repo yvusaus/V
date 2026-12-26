@@ -6,10 +6,6 @@
 bash <(wget -qO- https://raw.githubusercontent.com/yvusaus/V/main/install-vps.sh)
 ```
 
-自动装好：基础组件 → BBR + TCP 调优 → VLESS 节点（随机端口 20000–60000）→ `vps` 管理命令，最后自测并打印节点链接。不含 socat 保活（普通 VPS 没有 Azure 空闲超时，不需要）。
-
-> 云厂商安全组记得放行装完打印的那个随机端口。
-
 ## 日常管理命令
 
 查看节点链接：
